@@ -16,3 +16,15 @@ pytest -v test_pe3.py
 ```
 
 Result: 25 passed, 2 xfailed (the 2 XFAIL tests are expected).
+
+## Pair Exercise #4: Concurrency
+
+Completed individually by **Bobby Cruz** (no partner).
+
+- `pe4.py`: downloads the references for Wikipedia topics related to "generative artificial intelligence" and saves each to `<title>.txt`, first sequentially (Section A) and then concurrently with `ThreadPoolExecutor` (Section B), printing the time each took.
+
+Run it (requires `pip install wikipedia`):
+
+```
+python pe4.py
+```
